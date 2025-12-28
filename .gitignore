@@ -1,0 +1,68 @@
+# Video Assets (large files)
+assets/videos/*.mp4
+assets/videos/*.webm
+assets/videos/*.mov
+assets/videos/*.avi
+
+# Keep poster images (smaller)
+!assets/videos/*.jpg
+!assets/videos/*.png
+
+# Keep guide documentation
+!assets/videos/VIDEO_ASSETS_GUIDE.md
+
+# OS Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*~
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Dependencies
+node_modules/
+.npm
+.yarn
+package-lock.json
+yarn.lock
+
+# Build outputs
+dist/
+build/
+.cache/
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Compressed files
+*.zip
+*.tar.gz
+*.rar

@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Day in Your Life - Timeline Experience</title>
+    <meta name="description" content="Experience a day powered by insights - from waking up rested to unlocking sleep secrets">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,500&display=swap" rel="stylesheet">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- GSAP for animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.4/ScrollTrigger.min.js"></script>
+</head>
+<body>
+
+    <!-- Timeline Container -->
+    <div class="timeline-container">
+
+        <!-- Desktop Timeline Line -->
+        <div class="timeline-line" aria-hidden="true"></div>
+
+        <!-- Section 1: Morning Wake-Up -->
+        <section class="timeline-section" data-time="6:00 AM" data-section="1">
+            <div class="timeline-content">
+
+                <!-- Desktop Timeline Marker -->
+                <div class="timeline-marker">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="time-label">
+                        <svg class="time-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 4V8L11 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>6:00 AM</span>
+                    </div>
+                </div>
+
+                <!-- Left Column: Text Content (Desktop) -->
+                <div class="text-content">
+                    <h2 class="section-heading">
+                        Wake up <span class="heading-italic">rested</span>
+                    </h2>
+                    <p class="section-description">
+                        Check your daily Readiness and Sleep Scores in the Oura app to optimize your lifestyle and recovery.
+                    </p>
+                </div>
+
+                <!-- Right Column: Video & Overlay -->
+                <div class="media-content">
+                    <!-- Time Badge (Mobile) -->
+                    <div class="time-badge">
+                        <svg class="badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                        </svg>
+                        <span>6:00 AM</span>
+                    </div>
+
+                    <!-- Video Background -->
+                    <div class="video-container">
+                        <video
+                            class="timeline-video"
+                            muted
+                            loop
+                            playsinline
+                            poster="assets/videos/morning-poster.jpg"
+                            aria-label="Person waking up refreshed in the morning">
+                            <source src="assets/videos/morning-wakeup.mp4" type="video/mp4">
+                            <source src="assets/videos/morning-wakeup.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <!-- Data Overlay Card -->
+                    <div class="data-card">
+                        <div class="card-label">READINESS</div>
+                        <div class="circular-gauge">
+                            <svg class="gauge-svg" viewBox="0 0 160 160">
+                                <circle class="gauge-bg" cx="80" cy="80" r="65"/>
+                                <circle class="gauge-progress" cx="80" cy="80" r="65"
+                                        stroke-dasharray="408.41"
+                                        stroke-dashoffset="81.68"
+                                        transform="rotate(-90 80 80)"/>
+                                <svg class="crown-icon" x="66" y="30" width="28" height="28" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                                </svg>
+                            </svg>
+                            <div class="gauge-content">
+                                <div class="gauge-number">86</div>
+                                <div class="gauge-status">Optimal</div>
+                            </div>
+                        </div>
+                        <div class="card-tagline">Go get 'em!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 2: Midday Movement -->
+        <section class="timeline-section" data-time="12:00 PM" data-section="2">
+            <div class="timeline-content">
+
+                <!-- Desktop Timeline Marker -->
+                <div class="timeline-marker">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="time-label">
+                        <svg class="time-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 4V8L11 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>12:00 PM</span>
+                    </div>
+                </div>
+
+                <!-- Left Column: Text Content (Desktop) -->
+                <div class="text-content">
+                    <h2 class="section-heading">
+                        Stay <span class="heading-italic">active</span>
+                    </h2>
+                    <p class="section-description">
+                        Track your movement, calories burned, and active time throughout the day with real-time insights.
+                    </p>
+                </div>
+
+                <!-- Right Column: Video & Overlay -->
+                <div class="media-content">
+                    <!-- Time Badge (Mobile) -->
+                    <div class="time-badge">
+                        <svg class="badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10"/>
+                        </svg>
+                        <span>12:00 PM</span>
+                    </div>
+
+                    <!-- Video Background -->
+                    <div class="video-container">
+                        <video
+                            class="timeline-video"
+                            muted
+                            loop
+                            playsinline
+                            poster="assets/videos/midday-poster.jpg"
+                            aria-label="Person walking and staying active outdoors">
+                            <source src="assets/videos/midday-movement.mp4" type="video/mp4">
+                            <source src="assets/videos/midday-movement.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <!-- Data Overlay Card -->
+                    <div class="data-card">
+                        <div class="card-label">ACTIVITY</div>
+                        <div class="activity-stats">
+                            <div class="stat-row">
+                                <span class="stat-label">Steps</span>
+                                <span class="stat-value">8,432</span>
+                            </div>
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 65%"></div>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-label">Active minutes</span>
+                                <span class="stat-value">156 min</span>
+                            </div>
+                        </div>
+                        <div class="card-tagline">Keep moving!</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 3: Afternoon Balance -->
+        <section class="timeline-section" data-time="3:00 PM" data-section="3">
+            <div class="timeline-content">
+
+                <!-- Desktop Timeline Marker -->
+                <div class="timeline-marker">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="time-label">
+                        <svg class="time-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 4V8L11 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>3:00 PM</span>
+                    </div>
+                </div>
+
+                <!-- Left Column: Text Content (Desktop) -->
+                <div class="text-content">
+                    <h2 class="section-heading">
+                        Manage <span class="heading-italic">stress</span>
+                    </h2>
+                    <p class="section-description">
+                        Monitor your body's stress signals and discover moments to rest, recover, or push forward.
+                    </p>
+                </div>
+
+                <!-- Right Column: Video & Overlay -->
+                <div class="media-content">
+                    <!-- Time Badge (Mobile) -->
+                    <div class="time-badge">
+                        <svg class="badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <circle cx="12" cy="12" r="10"/>
+                        </svg>
+                        <span>3:00 PM</span>
+                    </div>
+
+                    <!-- Video Background -->
+                    <div class="video-container">
+                        <video
+                            class="timeline-video"
+                            muted
+                            loop
+                            playsinline
+                            poster="assets/videos/afternoon-poster.jpg"
+                            aria-label="Person taking a peaceful break and managing stress">
+                            <source src="assets/videos/afternoon-balance.mp4" type="video/mp4">
+                            <source src="assets/videos/afternoon-balance.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <!-- Data Overlay Card -->
+                    <div class="data-card">
+                        <div class="card-label">BALANCE</div>
+                        <div class="heart-rate-chart">
+                            <svg class="mini-chart" viewBox="0 0 200 80" preserveAspectRatio="none">
+                                <polyline
+                                    points="0,40 30,35 60,42 90,38 120,45 150,40 180,38 200,42"
+                                    fill="none"
+                                    stroke="currentColor"
+                                    stroke-width="2"/>
+                            </svg>
+                            <div class="heart-rate-value">
+                                <span class="hr-number">68</span>
+                                <span class="hr-unit">bpm</span>
+                            </div>
+                        </div>
+                        <div class="card-tagline">Find your flow</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 4: Evening Recovery -->
+        <section class="timeline-section" data-time="6:00 PM" data-section="4">
+            <div class="timeline-content">
+
+                <!-- Desktop Timeline Marker -->
+                <div class="timeline-marker">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="time-label">
+                        <svg class="time-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5"/>
+                            <path d="M8 4V8L11 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                        </svg>
+                        <span>6:00 PM</span>
+                    </div>
+                </div>
+
+                <!-- Left Column: Text Content (Desktop) -->
+                <div class="text-content">
+                    <h2 class="section-heading">
+                        Prioritize <span class="heading-italic">recovery</span>
+                    </h2>
+                    <p class="section-description">
+                        Identify restorative moments and adjust your evening routine for optimal sleep preparation.
+                    </p>
+                </div>
+
+                <!-- Right Column: Video & Overlay -->
+                <div class="media-content">
+                    <!-- Time Badge (Mobile) -->
+                    <div class="time-badge">
+                        <svg class="badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                        <span>6:00 PM</span>
+                    </div>
+
+                    <!-- Video Background -->
+                    <div class="video-container">
+                        <video
+                            class="timeline-video"
+                            muted
+                            loop
+                            playsinline
+                            poster="assets/videos/evening-poster.jpg"
+                            aria-label="Person winding down with gentle yoga in the evening">
+                            <source src="assets/videos/evening-recovery.mp4" type="video/mp4">
+                            <source src="assets/videos/evening-recovery.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <!-- Data Overlay Card -->
+                    <div class="data-card">
+                        <div class="card-label">RECOVERY</div>
+                        <div class="recovery-metric">
+                            <div class="recovery-icon">
+                                <svg width="48" height="48" viewBox="0 0 48 48" fill="none">
+                                    <path d="M24 8C15.163 8 8 15.163 8 24s7.163 16 16 16 16-7.163 16-16S32.837 8 24 8zm0 28c-6.627 0-12-5.373-12-12S17.373 12 24 12s12 5.373 12 12-5.373 12-12 12z" fill="currentColor" opacity="0.3"/>
+                                    <path d="M24 8c8.837 0 16 7.163 16 16" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+                                </svg>
+                            </div>
+                            <div class="recovery-score">
+                                <span class="score-number">92</span>
+                                <span class="score-label">HRV Score</span>
+                            </div>
+                        </div>
+                        <div class="card-tagline">You earned this</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section 5: Night Sleep -->
+        <section class="timeline-section" data-time="10:00 PM" data-section="5">
+            <div class="timeline-content">
+
+                <!-- Desktop Timeline Marker -->
+                <div class="timeline-marker">
+                    <div class="timeline-dot" aria-hidden="true"></div>
+                    <div class="time-label">
+                        <svg class="time-icon" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                            <path d="M14 8.5A6 6 0 1 1 7.5 2 5 5 0 0 0 14 8.5z" stroke="currentColor" stroke-width="1.5"/>
+                        </svg>
+                        <span>10:00 PM</span>
+                    </div>
+                </div>
+
+                <!-- Left Column: Text Content (Desktop) -->
+                <div class="text-content">
+                    <h2 class="section-heading">
+                        Unlock sleep <span class="heading-italic">insights</span>
+                    </h2>
+                    <p class="section-description">
+                        Get a detailed breakdown of your sleep stages, duration, and quality every morning.
+                    </p>
+                </div>
+
+                <!-- Right Column: Video & Overlay -->
+                <div class="media-content">
+                    <!-- Time Badge (Mobile) -->
+                    <div class="time-badge">
+                        <svg class="badge-icon" width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+                        </svg>
+                        <span>10:00 PM</span>
+                    </div>
+
+                    <!-- Video Background -->
+                    <div class="video-container">
+                        <video
+                            class="timeline-video"
+                            muted
+                            loop
+                            playsinline
+                            poster="assets/videos/night-poster.jpg"
+                            aria-label="Peaceful bedroom scene for restful sleep">
+                            <source src="assets/videos/night-sleep.mp4" type="video/mp4">
+                            <source src="assets/videos/night-sleep.webm" type="video/webm">
+                        </video>
+                    </div>
+
+                    <!-- Data Overlay Card -->
+                    <div class="data-card">
+                        <div class="card-label">SLEEP</div>
+                        <div class="sleep-stages">
+                            <div class="total-sleep">
+                                <span class="sleep-duration">7h 42m</span>
+                                <span class="sleep-label">Total Sleep</span>
+                            </div>
+                            <div class="stages-chart">
+                                <div class="stage-bar awake" style="width: 21%" title="Awake: 1h 21m">
+                                    <span class="sr-only">Awake</span>
+                                </div>
+                                <div class="stage-bar rem" style="width: 20%" title="REM: 1h 16m">
+                                    <span class="sr-only">REM Sleep</span>
+                                </div>
+                                <div class="stage-bar light" style="width: 64%" title="Light: 4h 4m">
+                                    <span class="sr-only">Light Sleep</span>
+                                </div>
+                                <div class="stage-bar deep" style="width: 16%" title="Deep: 1h 2m">
+                                    <span class="sr-only">Deep Sleep</span>
+                                </div>
+                            </div>
+                            <div class="stages-legend">
+                                <div class="legend-item"><span class="legend-color awake"></span> Awake 1h 21m</div>
+                                <div class="legend-item"><span class="legend-color rem"></span> REM 1h 16m</div>
+                                <div class="legend-item"><span class="legend-color light"></span> Light 4h 4m</div>
+                                <div class="legend-item"><span class="legend-color deep"></span> Deep 1h 2m</div>
+                            </div>
+                        </div>
+                        <div class="card-tagline">Sleep well</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Screen reader only text -->
+    <div class="sr-only">
+        <h1>A Day in Your Life - Health & Wellness Timeline</h1>
+        <p>This page shows how health tracking insights can guide you through your day, from morning readiness to evening recovery.</p>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/timeline.js"></script>
+
+</body>
+</html>

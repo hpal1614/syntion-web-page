@@ -1,0 +1,746 @@
+/* ============================================
+   CSS Reset & Base Styles
+   ============================================ */
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background-color: #F5F1ED;
+    color: #2C3E50;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+/* Screen reader only content */
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border-width: 0;
+}
+
+/* ============================================
+   Timeline Container
+   ============================================ */
+
+.timeline-container {
+    position: relative;
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Desktop Timeline Line (Hidden on mobile) */
+.timeline-line {
+    display: none;
+}
+
+/* ============================================
+   Timeline Sections - Mobile First
+   ============================================ */
+
+.timeline-section {
+    position: relative;
+    width: 100%;
+    margin-bottom: 60px;
+}
+
+.timeline-section:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-content {
+    position: relative;
+    width: 100%;
+}
+
+/* Desktop Timeline Marker (Hidden on mobile) */
+.timeline-marker {
+    display: none;
+}
+
+/* ============================================
+   Media Content (Video + Overlay)
+   ============================================ */
+
+.media-content {
+    position: relative;
+    width: 100%;
+    background: #1A2632;
+}
+
+.video-container {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+}
+
+.timeline-video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Time Badge (Mobile only) */
+.time-badge {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 12px;
+    background: rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 20px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 500;
+    z-index: 10;
+}
+
+.badge-icon {
+    width: 14px;
+    height: 14px;
+    opacity: 0.9;
+}
+
+/* ============================================
+   Data Overlay Cards
+   ============================================ */
+
+.data-card {
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    padding: 32px 24px;
+    background: rgba(26, 38, 50, 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    color: #FFFFFF;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    z-index: 5;
+}
+
+.card-label {
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+    margin-bottom: 16px;
+}
+
+.card-tagline {
+    margin-top: 20px;
+    font-size: 16px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+/* ============================================
+   Circular Gauge (Readiness Score)
+   ============================================ */
+
+.circular-gauge {
+    position: relative;
+    width: 160px;
+    height: 160px;
+    margin: 0 auto;
+}
+
+.gauge-svg {
+    width: 100%;
+    height: 100%;
+}
+
+.gauge-bg {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.2);
+    stroke-width: 8;
+}
+
+.gauge-progress {
+    fill: none;
+    stroke: #00A4CC;
+    stroke-width: 8;
+    stroke-linecap: round;
+    transition: stroke-dashoffset 1s ease;
+}
+
+.crown-icon {
+    color: #00A4CC;
+}
+
+.gauge-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    margin-top: 8px;
+}
+
+.gauge-number {
+    font-size: 56px;
+    font-weight: 300;
+    line-height: 1;
+    color: #FFFFFF;
+}
+
+.gauge-status {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgba(255, 255, 255, 0.8);
+    margin-top: 4px;
+}
+
+/* ============================================
+   Activity Stats (Section 2)
+   ============================================ */
+
+.activity-stats {
+    padding: 12px 0;
+}
+
+.stat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.stat-label {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.stat-value {
+    font-size: 18px;
+    font-weight: 500;
+    color: #FFFFFF;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 4px;
+    overflow: hidden;
+    margin: 16px 0;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #00A4CC 0%, #00D4FF 100%);
+    border-radius: 4px;
+    transition: width 1s ease;
+}
+
+/* ============================================
+   Heart Rate Chart (Section 3)
+   ============================================ */
+
+.heart-rate-chart {
+    position: relative;
+    padding: 20px 0;
+}
+
+.mini-chart {
+    width: 100%;
+    height: 60px;
+    color: #00A4CC;
+    margin-bottom: 12px;
+}
+
+.heart-rate-value {
+    display: flex;
+    align-items: baseline;
+    justify-content: center;
+    gap: 4px;
+}
+
+.hr-number {
+    font-size: 32px;
+    font-weight: 300;
+    color: #FFFFFF;
+}
+
+.hr-unit {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ============================================
+   Recovery Metric (Section 4)
+   ============================================ */
+
+.recovery-metric {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding: 12px 0;
+}
+
+.recovery-icon {
+    color: #00A4CC;
+}
+
+.recovery-score {
+    text-align: left;
+}
+
+.score-number {
+    display: block;
+    font-size: 36px;
+    font-weight: 300;
+    color: #FFFFFF;
+    line-height: 1;
+}
+
+.score-label {
+    display: block;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 4px;
+}
+
+/* ============================================
+   Sleep Stages (Section 5)
+   ============================================ */
+
+.sleep-stages {
+    padding: 12px 0;
+}
+
+.total-sleep {
+    text-align: center;
+    margin-bottom: 16px;
+}
+
+.sleep-duration {
+    display: block;
+    font-size: 32px;
+    font-weight: 300;
+    color: #FFFFFF;
+    line-height: 1;
+}
+
+.sleep-label {
+    display: block;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.7);
+    margin-top: 4px;
+}
+
+.stages-chart {
+    display: flex;
+    width: 100%;
+    height: 8px;
+    border-radius: 4px;
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+.stage-bar {
+    height: 100%;
+    transition: width 1s ease;
+}
+
+.stage-bar.awake {
+    background: #E8B4B8;
+}
+
+.stage-bar.rem {
+    background: #A7C7E7;
+}
+
+.stage-bar.light {
+    background: #9DC3E6;
+}
+
+.stage-bar.deep {
+    background: #4A7BA7;
+}
+
+.stages-legend {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    font-size: 11px;
+}
+
+.legend-item {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.legend-color {
+    width: 12px;
+    height: 12px;
+    border-radius: 2px;
+}
+
+.legend-color.awake {
+    background: #E8B4B8;
+}
+
+.legend-color.rem {
+    background: #A7C7E7;
+}
+
+.legend-color.light {
+    background: #9DC3E6;
+}
+
+.legend-color.deep {
+    background: #4A7BA7;
+}
+
+/* ============================================
+   Text Content (Below Video on Mobile)
+   ============================================ */
+
+.text-content {
+    padding: 40px 20px;
+    background: #F5F1ED;
+}
+
+.section-heading {
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #2C3E50;
+    margin-bottom: 16px;
+}
+
+.heading-italic {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 400;
+}
+
+.section-description {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4A5568;
+}
+
+/* ============================================
+   Tablet Breakpoint (768px+)
+   ============================================ */
+
+@media (min-width: 768px) {
+    .timeline-section {
+        margin-bottom: 80px;
+    }
+
+    .data-card {
+        width: 320px;
+        padding: 36px 28px;
+    }
+
+    .text-content {
+        padding: 50px 40px;
+    }
+
+    .section-heading {
+        font-size: 36px;
+    }
+
+    .section-description {
+        font-size: 17px;
+    }
+}
+
+/* ============================================
+   Desktop Breakpoint (1024px+)
+   ============================================ */
+
+@media (min-width: 1024px) {
+    /* Timeline Container */
+    .timeline-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 80px 60px;
+    }
+
+    /* Show vertical timeline line */
+    .timeline-line {
+        display: block;
+        position: absolute;
+        left: 25%;
+        top: 120px;
+        bottom: 120px;
+        width: 2px;
+        background: #D1D5DB;
+        transform: translateX(-50%);
+    }
+
+    /* Timeline Sections */
+    .timeline-section {
+        margin-bottom: 120px;
+    }
+
+    .timeline-content {
+        display: grid;
+        grid-template-columns: 40% 60%;
+        gap: 60px;
+        align-items: center;
+    }
+
+    /* Show timeline marker */
+    .timeline-marker {
+        display: block;
+        position: absolute;
+        left: 25%;
+        top: 50%;
+        transform: translate(-50%, -50%);
+        z-index: 10;
+    }
+
+    .timeline-dot {
+        width: 24px;
+        height: 24px;
+        border: 3px solid #00A4CC;
+        border-radius: 50%;
+        background: #F5F1ED;
+        box-shadow: 0 0 0 6px #F5F1ED;
+        animation: pulse-dot 2s ease-in-out infinite;
+    }
+
+    @keyframes pulse-dot {
+        0%, 100% {
+            transform: scale(1);
+            opacity: 1;
+        }
+        50% {
+            transform: scale(1.1);
+            opacity: 0.9;
+        }
+    }
+
+    .time-label {
+        position: absolute;
+        top: 50%;
+        left: 40px;
+        transform: translateY(-50%);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        white-space: nowrap;
+        font-size: 18px;
+        font-weight: 500;
+        color: #2C3E50;
+    }
+
+    .time-icon {
+        width: 16px;
+        height: 16px;
+        color: #00A4CC;
+    }
+
+    /* Hide mobile time badge */
+    .time-badge {
+        display: none;
+    }
+
+    /* Text Content (Left Column) */
+    .text-content {
+        padding: 0;
+        background: transparent;
+        order: 1;
+    }
+
+    .section-heading {
+        font-size: 40px;
+        margin-bottom: 20px;
+    }
+
+    .section-description {
+        font-size: 18px;
+        max-width: 480px;
+    }
+
+    /* Media Content (Right Column) */
+    .media-content {
+        order: 2;
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .media-content:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 16px 48px rgba(0, 0, 0, 0.2);
+    }
+
+    .media-content:hover .timeline-video {
+        filter: brightness(1.05);
+    }
+
+    /* Data Card - Bottom Right Position */
+    .data-card {
+        bottom: 40px;
+        right: 40px;
+        left: auto;
+        transform: none;
+    }
+
+    .data-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
+    }
+}
+
+/* ============================================
+   Large Desktop (1440px+)
+   ============================================ */
+
+@media (min-width: 1440px) {
+    .timeline-container {
+        padding: 100px 80px;
+    }
+
+    .section-heading {
+        font-size: 44px;
+    }
+
+    .section-description {
+        font-size: 19px;
+    }
+}
+
+/* ============================================
+   Reduced Motion Preference
+   ============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    .timeline-dot {
+        animation: none;
+    }
+}
+
+/* ============================================
+   Focus States (Accessibility)
+   ============================================ */
+
+*:focus-visible {
+    outline: 2px solid #00A4CC;
+    outline-offset: 4px;
+}
+
+/* ============================================
+   Print Styles
+   ============================================ */
+
+@media print {
+    .timeline-video,
+    .data-card {
+        display: none;
+    }
+
+    .timeline-section {
+        page-break-inside: avoid;
+    }
+}
+
+/* ============================================
+   Animation Classes (for GSAP)
+   ============================================ */
+
+.fade-in {
+    opacity: 0;
+}
+
+.slide-up {
+    opacity: 0;
+    transform: translateY(30px);
+}
+
+.slide-left {
+    opacity: 0;
+    transform: translateX(-30px);
+}
+
+.slide-right {
+    opacity: 0;
+    transform: translateX(30px);
+}
+
+.scale-in {
+    opacity: 0;
+    transform: scale(0);
+}
+
+/* Loading state for videos */
+.video-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(90deg, #1A2632 0%, #2C3E50 50%, #1A2632 100%);
+    background-size: 200% 100%;
+    animation: loading-shimmer 1.5s infinite;
+    z-index: 1;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.video-container.loading::before {
+    opacity: 1;
+}
+
+@keyframes loading-shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
